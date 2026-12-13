@@ -68,7 +68,7 @@
           fel2: 'Det bildas koldioxid. Gasen bubblar ut och gör att det fräser.' },
         { q: 'Hur kan man visa att en gas är koldioxid?', svar: ['Den gör kalkvatten grumligt', 'Den brinner med låga', 'Den blir blå i lackmus'], ratt: 0,
           bra: 'Rätt! Koldioxid gör kalkvatten grumligt. Det är det säkra provet i laboratoriet.',
-          fel2: 'Koldioxid gör kalkvatten grumligt. Den brinner inte och ändrar inte lackmus.' },
+          fel2: 'Koldioxid gör kalkvatten grumligt. Den brinner inte, och den gör inte lackmuspapper blått.' },
         { q: 'Varför kan ett syraneutraliserande medel hjälpa mot halsbränna?', svar: ['Det ökar magsyran', 'Det neutraliserar en del av magsyran', 'Det bildar socker i magen'], ratt: 1,
           bra: 'Rätt! Medlet är basiskt och neutraliserar en del av den sura magsaften, så det svider mindre.',
           fel2: 'Medlet är basiskt och neutraliserar en del av magsyran. Det ökar den inte.' }

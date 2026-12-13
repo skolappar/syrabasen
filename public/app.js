@@ -48,6 +48,8 @@ function rita(w, h) {
 
 function text(t, x, y, storlek, farg, justering) {
   ctx.fillStyle = farg || '#2C2A26';
+  /* a floor so the labels stay readable on a phone (they were 6–8 px); the scale's numbers pass a negative size for a lower floor */
+  storlek = storlek < 0 ? Math.max(9, -storlek) : Math.max(11, storlek);
   ctx.font = '700 ' + Math.round(storlek) + 'px system-ui, sans-serif';
   ctx.textAlign = justering || 'center';
   ctx.textBaseline = 'middle';
@@ -70,7 +72,7 @@ function ritaSkala(w, h) {
   ctx.strokeStyle = '#2C2A26'; ctx.lineWidth = 2;
   ctx.strokeRect(x0, y0, v, bandH);
   for (let k = 0; k <= 14; k += 1) {
-    text(String(k), x0 + (k + 0.5) * steg, y0 + bandH + 20, Math.min(steg * 0.62, 20), '#2C2A26');
+    text(String(k), x0 + (k + 0.5) * steg, y0 + bandH + 20, -Math.min(steg * 0.62, 20), '#2C2A26');
   }
   text('surt', x0 + v * 0.17, y0 - 22, Math.min(w * 0.030, 22), '#C0392B');
   text('neutralt', x0 + v * 0.47, y0 - 22, Math.min(w * 0.030, 22), '#5C7A4A');

@@ -48,8 +48,7 @@ window.__ROST = {
  "Rätt! Syra och karbonat bildar koldioxid, som bubblar ut. Därför fräser bakpulver i en sur deg.": "bc334c9d8c",
  "Det bildas koldioxid. Gasen bubblar ut och gör att det fräser.": "5174733c77",
  "Hur kan man visa att en gas är koldioxid?": "f27afe1648",
- "Rätt! Koldioxid gör kalkvatten grumligt. Det är det säkra provet i laboratoriet.": "64c5ded539",
- "Koldioxid gör kalkvatten grumligt. Den brinner inte och ändrar inte lackmus.": "a0f82fb3e5",
+ "Rätt! Koldioxid gör kalkvatten grumligt. Det är det säkra provet i laboratoriet.": "64c5ded539", "Koldioxid gör kalkvatten grumligt. Den brinner inte, och den gör inte lackmuspapper blått.": "5661077426",
  "Varför kan ett syraneutraliserande medel hjälpa mot halsbränna?": "44a2d24377",
  "Rätt! Medlet är basiskt och neutraliserar en del av den sura magsaften, så det svider mindre.": "80e3c75a57",
  "Medlet är basiskt och neutraliserar en del av magsyran. Det ökar den inte.": "87e5c92e2e"
